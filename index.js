@@ -25,7 +25,7 @@ const client = new Client({
 
 // Carrega o prompt do sistema
 let systemPrompt = "Você é um assistente virtual prestativo. Seja conciso e amigável em suas respostas.";
-const promptPath = path.join(__dirname, 'prompts', 'system_prompt.txt');
+const promptPath = path.join(__dirname, 'system_prompt.txt');
 if (fs.existsSync(promptPath)) {
     systemPrompt = fs.readFileSync(promptPath, 'utf8');
 } else if (fs.existsSync(path.join(__dirname, 'system_prompt.txt'))) {
